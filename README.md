@@ -1,6 +1,6 @@
 ## Lucas Rojas
 
-Estudiante de la **Licenciatura en Ciencias de Datos** en la Universidad de Buenos Aires. Actualmente finalizando el título de Bachiller Universitario en Ciencias de Datos.
+Estudiante de la **Licenciatura en Ciencias de Datos** en la Universidad de Buenos Aires. 
 
 Me enfoco en el trabajo con información y la elaboración de reportes utilizando herramientas como Excel, SQL y Power BI, contribuyendo al análisis y organización de datos para la toma de decisiones.
 
