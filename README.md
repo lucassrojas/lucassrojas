@@ -7,6 +7,7 @@ Estudiante de la **Licenciatura en Ciencias de Datos** en la Universidad de Buen
 - **SQL Server**
 - **Microsoft Excel**
 - **Power BI**
+- **Python**
 
 ## Proyectos
 
