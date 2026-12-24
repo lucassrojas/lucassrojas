@@ -2,7 +2,6 @@
 
 Estudiante de la **Licenciatura en Ciencias de Datos** en la Universidad de Buenos Aires. 
 
-Me enfoco en la elaboración de reportes utilizando herramientas como Excel, SQL y Power BI, contribuyendo al análisis y organización de datos para la toma de decisiones.
 
 ## Herramientas
 - **SQL Server**
